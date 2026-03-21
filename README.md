@@ -1,15 +1,14 @@
 # Juego-Piedra-Papel-Tijera
 ¡Bienvenido al clásico juego de Piedra, Papel o Tijera! Esta es una implementación sencilla, visual y adictiva desarrollada con tecnologías web estándar. El objetivo es ser el primero en llegar a 10 puntos para vencer a la computadora.
- Características
-Interfaz Dinámica: Fondo animado con gradientes sutiles que cambian de posición.
 
-Sistema de Puntuación: Registro en tiempo real de victorias del usuario, de la PC y empates.
+# Características
+- Fondo animado con gradientes sutiles que cambian de posición.
 
-Lógica de Juego: El primero en alcanzar 10 puntos gana la partida.
+- Registro en tiempo real de victorias del usuario, de la PC y empates.
 
-Feedback Visual: Los colores cambian según el resultado (Verde para ganar, Rojo para perder, Gris para empate).
+- El primero en alcanzar 10 puntos gana la partida.
 
-Estado de Juego: Los botones se desactivan al finalizar la partida para evitar clics accidentales hasta que se reinicie.
+- Los botones se desactivan al finalizar la partida para evitar clics accidentales hasta que se reinicie.
 
 # Tecnologías Utilizadas
 HTML5: Estructura del juego y contenedores.
@@ -34,3 +33,9 @@ Ver el resultado: El panel mostrará qué eligió la PC y quién ganó la ronda.
 Ganar la partida: ¡Sigue jugando hasta que tú o la PC alcancen los 10 puntos!
 
 Reiniciar: Una vez que alguien gane, aparecerá un botón de Reiniciar para volver a empezar desde cero.
+
+# Estructura del Proyecto
+
+├── index.html   # Estructura principal y elementos visuales
+├── style.css    # Estilos, animaciones y diseño visual
+└── script.js    # Lógica de juego y manejo de puntuación
