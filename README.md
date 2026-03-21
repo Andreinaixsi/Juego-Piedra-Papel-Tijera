@@ -16,9 +16,9 @@ HTML5: Estructura del juego y contenedores.
 
 CSS3: Estilos modernos, uso de Flexbox, animaciones (@keyframes) y diseño responsivo.
 
-JavaScript (Vanilla): Lógica del motor de juego, manejo de eventos y actualización del DOM.
+JavaScript: Lógica del juego, manejo de eventos y actualización del DOM.
 
-Cómo Jugar
+# Cómo Jugar
 Abrir el archivo: Ejecuta el archivo index.html en cualquier navegador moderno.
 
 Hacer tu jugada: Haz clic en uno de los tres botones:
@@ -33,4 +33,4 @@ Ver el resultado: El panel mostrará qué eligió la PC y quién ganó la ronda.
 
 Ganar la partida: ¡Sigue jugando hasta que tú o la PC alcancen los 10 puntos!
 
-Reiniciar: Una vez que alguien gane, aparecerá un botón de 🔄 Reiniciar para volver a empezar desde cero.
+Reiniciar: Una vez que alguien gane, aparecerá un botón de Reiniciar para volver a empezar desde cero.
